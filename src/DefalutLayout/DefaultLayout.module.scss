@@ -1,0 +1,19 @@
+.wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #fcfcfc;
+}
+
+.container {
+    display: flex;
+    flex: 1;
+    position: relative;
+}
+
+.content-layout {
+    flex: 1;
+    padding: 24px 40px;
+    background-color: #fafafa;
+    overflow-y: auto;
+}

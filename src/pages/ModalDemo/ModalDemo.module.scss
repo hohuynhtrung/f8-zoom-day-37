@@ -1,0 +1,91 @@
+.modal-system {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 24px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+
+    h2 {
+        font-size: 24px;
+        font-weight: 700;
+        color: #292929;
+        margin-bottom: 20px;
+        position: relative;
+        padding-bottom: 10px;
+
+        &::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: #f05123;
+            border-radius: 2px;
+        }
+    }
+
+    .modal-btn {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 24px;
+
+        button {
+            outline: none;
+            border: 1px solid #dcdcdc;
+            background: #ffffff;
+            color: #333333;
+            padding: 10px 20px;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+
+            &:hover {
+                border-color: #f05123;
+                color: #f05123;
+                background: rgba(240, 81, 35, 0.05);
+                transform: translateY(-2px);
+                box-shadow: 0 4px 12px rgba(240, 81, 35, 0.1);
+            }
+
+            &:active {
+                transform: translateY(0);
+            }
+        }
+    }
+}
+
+h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1d1d1f;
+    margin: 0 0 12px 0;
+}
+
+p {
+    font-size: 15px;
+    color: #555555;
+    line-height: 1.6;
+    margin: 0 0 20px 0;
+}
+
+button {
+    padding: 8px 18px;
+    background: #f05123;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+
+    &:hover {
+        background: #b73710;
+    }
+}

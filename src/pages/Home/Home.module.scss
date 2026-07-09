@@ -1,0 +1,19 @@
+.home {
+    padding: 40px;
+    text-align: center;
+
+    .menu-nav {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+
+        .btn {
+            padding: 12px 24px;
+            background: #f05123;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+        }
+    }
+}
