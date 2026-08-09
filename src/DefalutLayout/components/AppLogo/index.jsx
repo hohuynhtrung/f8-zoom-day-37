@@ -6,8 +6,8 @@ export default function AppLogo() {
   return (
     <div className={style["app-logo"]}>
       <Link to={"/"} className={style["logo-brand"]}>
-        <img src={Images.logo} alt="" />
-        <span>Học lập trình để đi làm</span>
+        <img src={Images.logo} alt="F8" />
+        <h1>Học lập trình để đi làm</h1>
       </Link>
     </div>
   );

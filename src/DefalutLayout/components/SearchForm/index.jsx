@@ -1,4 +1,4 @@
-import style from "./SearchFrom.module.scss";
+import style from "./SearchForm.module.scss";
 import Images from "../../../assets/images";
 import Icons from "../../../assets/icons";
 import { useEffect, useRef, useState } from "react";
@@ -69,6 +69,7 @@ const searchResults = {
 export default function SearchForm() {
   const [isOpen, setIsOpen] = useState(false);
   const searchRef = useRef(null);
+  const [keyword, setKeyword] = useState("");
 
   useEffect(() => {
     function handleClickOutside(event) {
@@ -87,17 +88,23 @@ export default function SearchForm() {
           <img src={Icons.iconSearch} alt="Search Icon" />
         </span>
         <input
+          value={keyword}
           type="text"
           placeholder="Tìm kiếm khóa học, bài viết, hỏi đáp..."
           className={style["search-input"]}
+          onChange={(e) => setKeyword(e.target.value)}
           onFocus={() => setIsOpen(true)}
         />
 
-        {isOpen && (
-          <div className={style["search-result-dropdown"]}>
+        {isOpen && keyword.length > 0 && (
+          <div
+            className={`${style["search-result-dropdown"]} ${
+              isOpen && keyword.length > 0 ? style["show"] : ""
+            }`}
+          >
             <div className={style["result-section"]}>
               <div className={style["section-header"]}>
-                <h5>Khóa học</h5>
+                <h5>HÓA HỌC</h5>
                 <button className={style["view-more"]}>Xem thêm</button>
               </div>
               {searchResults.courses.map((item) => (
@@ -115,7 +122,7 @@ export default function SearchForm() {
 
             <div className={style["result-section"]}>
               <div className={style["section-header"]}>
-                <h5>Bài viết</h5>
+                <h5>BÀI VIẾT</h5>
                 <button className={style["view-more"]}>Xem thêm</button>
               </div>
               {searchResults.articles.map((item) => (
@@ -133,7 +140,7 @@ export default function SearchForm() {
 
             <div className={style["result-section"]}>
               <div className={style["section-header"]}>
-                <h5>Video</h5>
+                <h5>VIDEO</h5>
                 <button className={style["view-more"]}>Xem thêm</button>
               </div>
               {searchResults.videos.map((item) => (

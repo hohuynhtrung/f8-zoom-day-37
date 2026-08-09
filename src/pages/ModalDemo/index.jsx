@@ -17,6 +17,9 @@ export default function ModalDemo() {
           No Close on Overlay Click
         </button>
         <button onClick={() => setModalType("noEsc")}>No Close on Esc</button>
+        <button onClick={() => setModalType("customClass")}>
+          Custom ClassName
+        </button>
       </div>
       <Modal isOpen={modalType === "basic"} onRequestClose={closeModal}>
         <h3>Basic Modal</h3>
@@ -53,6 +56,17 @@ export default function ModalDemo() {
       >
         <h3>Khóa nút ESC</h3>
         <p>Hãy thữ bấm nút ESC trên bàn phím xem, không tắt được đâu nhé</p>
+        <button onClick={closeModal}>Đóng</button>
+      </Modal>
+
+      <Modal
+        isOpen={modalType === "customClass"}
+        onRequestClose={closeModal}
+        overlayClassName="my-custom-overlay"
+        className="my-custom-modal"
+      >
+        <h3>Custom ClassName</h3>
+        <p>Modal này dùng overlay và className riêng để override style.</p>
         <button onClick={closeModal}>Đóng</button>
       </Modal>
     </div>

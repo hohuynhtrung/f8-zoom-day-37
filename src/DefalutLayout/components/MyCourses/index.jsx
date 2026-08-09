@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import style from "./MyCoures.module.scss";
+import style from "./MyCourses.module.scss";
 import Images from "../../../assets/images";
 
 const listCourses = [
@@ -8,46 +8,53 @@ const listCourses = [
     title: "Javascript cơ bản",
     lastLearned: "Học cách đây 23 giờ trước",
     image: Images.imgHTML,
+    progress: 65,
   },
   {
     id: 2,
     title: "HTML&CSS cơ bản",
     lastLearned: "Học cách đây 23 giờ trước",
     image: Images.imgHTML,
+    progress: 80,
   },
   {
     id: 3,
     title: "ReactJS cơ bản",
     lastLearned: "Học cách đây 23 giờ trước",
     image: Images.imgHTML,
+    progress: 10,
   },
   {
     id: 4,
     title: "ReactJS",
     lastLearned: "Học cách đây 23 giờ trước",
     image: Images.imgHTML,
+    progress: 65,
   },
   {
     id: 5,
     title: "Taiwinld ",
     lastLearned: "Học cách đây 23 giờ trước",
     image: Images.imgHTML,
+    progress: 100,
   },
   {
     id: 6,
     title: "Fullstack",
     lastLearned: "Học cách đây 23 giờ trước",
     image: Images.imgHTML,
+    progress: 100,
   },
   {
     id: 7,
     title: "Javascript nâng cao",
     lastLearned: "Học cách đây 23 giờ trước",
     image: Images.imgHTML,
+    progress: 100,
   },
 ];
 
-export default function MyCoures() {
+export default function MyCourses() {
   const [isOpen, setIsOpen] = useState(false);
   const dropdownRef = useRef(null);
 

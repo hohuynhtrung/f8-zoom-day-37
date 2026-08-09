@@ -1,7 +1,7 @@
 import style from "./Header.module.scss";
 import AppLogo from "../AppLogo";
 import SearchForm from "../SearchForm";
-import MyCoures from "../MyCoures";
+import MyCourses from "../MyCourses";
 import Notification from "../Notification";
 import UserMenu from "../UserMenu";
 
@@ -15,7 +15,7 @@ export default function Header() {
         <SearchForm />
       </div>
       <div className={style["header-right"]}>
-        <MyCoures />
+        <MyCourses />
         <Notification />
         <UserMenu />
       </div>
